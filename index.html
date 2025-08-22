@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מדריך השוואת השקעות פנסיוניות - רועי רומנו</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-shadow { box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        .hover-scale { transition: transform 0.3s ease; }
+        .hover-scale:hover { transform: scale(1.02); }
+        .flowchart-button { transition: all 0.3s ease; }
+        .flowchart-button:hover { transform: translateY(-2px); }
+        .comparison-table th { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); }
+        @media print {
+            body { font-size: 12px; }
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl font-bold mb-4">
+                <i class="fas fa-chart-line ml-3"></i>
+                מדריך השוואת השקעות פנסיוניות
+            </h1>
+            <p class="text-xl opacity-90">קופת גמל תיקון 190 vs פוליסת חיסכון</p>
+            <p class="text-lg mt-2 opacity-80">מדריך מקיף לבחירה מושכלת • 2025</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Introduction -->
+        <section class="bg-white rounded-xl card-shadow p-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b-2 border-blue-500 pb-2">
+                <i class="fas fa-info-circle text-blue-500 ml-2"></i>
+                מבוא
+            </h2>
+            <p class="text-gray-600 leading-relaxed text-lg">
+                בחירת אפיק ההשקעה הנכון היא החלטה קריטית המשפיעה על העתיד הפיננסי שלך. 
+                מדריך זה מציג השוואה מקיפה בין שני האפיקים המרכזיים: קופת גמל בתיקון 190 לפוליסת חיסכון, 
+                כולל כל הקריטריונים הרלוונטיים לקבלת החלטה מושכלת.
+            </p>
+        </section>
+
+        <!-- Comparison Table -->
+        <section class="bg-white rounded-xl card-shadow p-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-500 pb-2">
+                <i class="fas fa-balance-scale text-blue-500 ml-2"></i>
+                השוואה מקיפה
+            </h2>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full comparison-table rounded-lg overflow-hidden">
+                    <thead>
+                        <tr class="text-white">
+                            <th class="px-6 py-4 text-right font-semibold">קריטריון</th>
+                            <th class="px-6 py-4 text-center font-semibold">קופת גמל תיקון 190</th>
+                            <th class="px-6 py-4 text-center font-semibold">פוליסת חיסכון</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white">
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold text-gray-700">מיסוי במשיכה</td>
+                            <td class="px-6 py-4 text-center text-green-600 font-semibold">15% על הרווח הנומינלי</td>
+                            <td class="px-6 py-4 text-center text-orange-600 font-semibold">25% על הרווח הריאלי</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold text-gray-700">נזילות</td>
+                            <td class="px-6 py-4 text-center text-red-600 font-semibold">נזילות מוגבלת*<br>גיל 60+ וקצבה מזערית**</td>
+                            <td class="px-6 py-4 text-center text-green-600 font-semibold">מלאה בכל עת</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold text-gray-700">עלויות שנתיות</td>
+                            <td class="px-6 py-4 text-center text-green-600 font-semibold">0.6% - 0.8%</td>
+                            <td class="px-6 py-4 text-center text-orange-600 font-semibold">0.8% - 1%</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold text-gray-700">מגבלת הפקדה</td>
+                            <td class="px-6 py-4 text-center text-green-600 font-semibold">ללא מגבלה***</td>
+                            <td class="px-6 py-4 text-center text-green-600 font-semibold">ללא מגבלה</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold text-gray-700">סכום מומלץ</td>
+                            <td class="px-6 py-4 text-center font-semibold text-blue-600">מעל 400,000 ₪</td>
+                            <td class="px-6 py-4 text-center font-semibold text-blue-600">מעל 100,000 ₪</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold text-gray-700">סכום נעול</td>
+                            <td class="px-6 py-4 text-center text-red-600 font-semibold">38,412 ₪ בכל הפקדה שנתית</td>
+                            <td class="px-6 py-4 text-center text-green-600 font-semibold">אין</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold text-gray-700">דרישות משיכה</td>
+                            <td class="px-6 py-4 text-center text-red-600 font-semibold">3 תלושי שכר אחרונים</td>
+                            <td class="px-6 py-4 text-center text-green-600 font-semibold">אין דרישות</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold text-gray-700">אפשרויות משיכה</td>
+                            <td class="px-6 py-4 text-center text-blue-600 font-semibold">קצבה פטורה ממס או משיכת דמי אנונה במס</td>
+                            <td class="px-6 py-4 text-center text-orange-600 font-semibold">משיכת דמי אנונה במס</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-gray-50">
+                            <td class="px-6 py-4 font-semibold text-gray-700">סעיף 125ד (נולדים ב-1948 ומטה)</td>
+                            <td class="px-6 py-4 text-center text-red-600 font-semibold">לא רלוונטי</td>
+                            <td class="px-6 py-4 text-center text-green-600 font-semibold">החזר עד 4,590 ₪/שנה****</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Footnotes -->
+            <div class="mt-6 text-sm text-gray-600 space-y-2 bg-gray-50 p-4 rounded-lg">
+                <p><strong>*</strong> משיכה מותנית בגיל 60 ומעלה ובקיום קצבה מזערית כמוגדר בחוק.</p>
+                <p><strong>**</strong> קצבה מזערית לטובת תיקון 190: קצבה מפנסיה תקציבית או מחיסכון פנסיוני בגובה 5,183 ₪ לחודש (2025). לא כל קצבה נחשבת לטובת התנאי הזה.</p>
+                <p><strong>***</strong> על פי הנחיית רשות המסים, בסכומי הפקדה גבוהים (על פי גיל העמית במועד ההפקדה), משיכת הכספים בדרך של היוון קצבה מוכרת, תיעשה תוך פנייה לפקיד שומה ולא ישירות מול הקופה.</p>
+                <p><strong>****</strong> סעיף 125ד: החזר מס לנולדים ב-1948 ומטה - יחיד: עד 3,750 ₪, זוג: עד 4,590 ₪. ההטבה אינה אוטומטית ויש לבקש כל שנה.</p>
+            </div>
+        </section>
+
+        <!-- Interactive Flowchart -->
+        <section class="bg-white rounded-xl card-shadow p-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-500 pb-2">
+                <i class="fas fa-route text-blue-500 ml-2"></i>
+                תרשים זרימה לקבלת החלטות
+            </h2>
+            
+            <div id="flowchart" class="text-center">
+                <div id="question-container" class="mb-6">
+                    <h3 id="question-text" class="text-xl font-semibold mb-4 text-gray-800"></h3>
+                    <div id="answers-container" class="space-y-3"></div>
+                </div>
+                
+                <div id="result-container" class="hidden">
+                    <div class="bg-gradient-to-r from-green-400 to-blue-500 text-white p-6 rounded-lg">
+                        <h3 class="text-2xl font-bold mb-4">המלצה מותאמת אישית</h3>
+                        <div id="recommendation-text" class="text-lg leading-relaxed"></div>
+                        <button onclick="restartFlowchart()" class="mt-6 bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300">
+                            <i class="fas fa-redo ml-2"></i>התחל מחדש
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Points -->
+        <section class="bg-white rounded-xl card-shadow p-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b-2 border-blue-500 pb-2">
+                <i class="fas fa-lightbulb text-blue-500 ml-2"></i>
+                נקודות מפתח לזכור
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-red-50 border-r-4 border-red-500 p-4 rounded-lg">
+                    <h3 class="font-bold text-red-700 mb-2">
+                        <i class="fas fa-exclamation-triangle ml-2"></i>
+                        חסרונות תיקון 190
+                    </h3>
+                    <ul class="text-red-600 space-y-1 text-sm">
+                        <li>• 38,412 ₪ נעולים בכל הפקדה שנתית</li>
+                        <li>• דרישה ל-3 תלושי שכר לכל משיכה</li>
+                        <li>• סיכון "התקעות" אם הקצבה יורדת</li>
+                        <li>• נזילות מוגבלת עד גיל 60</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-green-50 border-r-4 border-green-500 p-4 rounded-lg">
+                    <h3 class="font-bold text-green-700 mb-2">
+                        <i class="fas fa-check-circle ml-2"></i>
+                        יתרונות פוליסת חיסכון
+                    </h3>
+                    <ul class="text-green-600 space-y-1 text-sm">
+                        <li>• נזילות מלאה ללא תנאים</li>
+                        <li>• סעיף 125ד לנולדים ב-1948 ומטה</li>
+                        <li>• עלויות תחרותיות בסכומים גבוהים</li>
+                        <li>• ללא דרישות בירוקרטיות</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-xl p-8 text-center mb-8">
+            <h2 class="text-2xl font-bold mb-4">
+                <i class="fas fa-question-circle ml-2"></i>
+                עדיין מתלבטים?
+            </h2>
+            <p class="text-lg mb-6 opacity-90">צרו איתי קשר לייעוץ מקצועי ומותאם אישית</p>
+            
+            <div class="flex justify-center space-x-4 space-x-reverse">
+                <a href="tel:0528089808" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300 flowchart-button">
+                    <i class="fas fa-phone ml-2"></i>
+                    052-8089808
+                </a>
+                <a href="https://wa.me/972528089808" target="_blank" class="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition duration-300 flowchart-button">
+                    <i class="fab fa-whatsapp ml-2"></i>
+                    WhatsApp
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer with Disclaimer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-6">
+                <h3 class="text-xl font-bold mb-2">רועי רומנו - מתכנן פיננסי</h3>
+                <div class="flex justify-center space-x-6 space-x-reverse text-lg">
+                    <a href="mailto:roeir@ar-fo.co.il" class="hover:text-blue-300 transition duration-300">
+                        <i class="fas fa-envelope ml-2"></i>
+                        roeir@ar-fo.co.il
+                    </a>
+                    <a href="tel:0528089808" class="hover:text-blue-300 transition duration-300">
+                        <i class="fas fa-phone ml-2"></i>
+                        052-8089808
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-600 pt-6">
+                <h4 class="font-bold text-lg mb-3 text-center">הודעת הגבלת אחריות</h4>
+                <div class="text-sm text-gray-300 leading-relaxed max-w-4xl mx-auto">
+                    <p class="mb-3">
+                        <strong>המידע במדריך זה מיועד למטרות מידע והשכלה בלבד ואינו מהווה ייעוץ פיננסי, השקעות או פנסיוני אישי.</strong> 
+                        כל החלטת השקעה צריכה להתבסס על ייעוץ מקצועי ואישי המתחשב בנסיבות הספציפיות, המצב הפיננסי, 
+                        יעדי ההשקעה וסובלנות הסיכון של כל אדם בנפרד.
+                    </p>
+                    <p class="mb-3">
+                        <strong>המחבר אינו נושא באחריות לכל נזק ישיר או עקיף</strong> שייגרם כתוצאה מהסתמכות על המידע המופיע במדריך זה. 
+                        נתוני השוק, התקנות והחוקים עשויים להשתנות, ומומלץ לוודא את רלוונטיות המידע טרם קבלת החלטות.
+                    </p>
+                    <p class="text-center">
+                        <strong>לייעוץ מקצועי ומותאם אישית, פנו לבעל רישיון מתאים בתחום הפנסיוני והפיננסי.</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const questions = [
+            {
+                id: 1,
+                text: "מה גיל הלקוח?",
+                answers: [
+                    { text: "מתחת לגיל 60", next: 2 },
+                    { text: "גיל 60 ומעלה", next: 3 }
+                ]
+            },
+            {
+                id: 2,
+                text: "האם הלקוח מתכנן לגיל הפרישה?",
+                answers: [
+                    { text: "כן, זה חיסכון לפרישה", next: 4 },
+                    { text: "לא, זה חיסכון לטווח קצר-בינוני", result: "פוליסת חיסכון מומלצת עבורכם בשל הנזילות הגבוהה ואי התלות בגיל או קצבה." }
+                ]
+            },
+            {
+                id: 3,
+                text: "האם יש לו קצבה חודשית מעל 5,183 ₪?",
+                answers: [
+                    { text: "כן", next: 5 },
+                    { text: "לא", result: "פוליסת חיסכון מומלצת עבורכם מכיוון שאין עמידה בתנאי הקצבה המזערית הנדרשת לתיקון 190." },
+                    { text: "לא בטוח מה נחשב", next: 6 }
+                ]
+            },
+            {
+                id: 4,
+                text: "איך אתם מתכננים להשתמש בכסף בעתיד?",
+                answers: [
+                    { text: "קצבה חודשית פטורה ממס", next: 7 },
+                    { text: "משיכות תקופתיות לפי הצורך", next: 8 },
+                    { text: "בעיקר לירושה", next: 9 }
+                ]
+            },
+            {
+                id: 5,
+                text: "מה גובה הסכום המיועד להשקעה?",
+                answers: [
+                    { text: "עד 200,000 ₪", next: 10 },
+                    { text: "200,000 - 500,000 ₪", next: 11 },
+                    { text: "מעל 500,000 ₪", next: 12 }
+                ]
+            },
+            {
+                id: 6,
+                text: "קצבה מזערית כוללת פנסיית זקנה, קרן פנסיה או קצבה ממעסיק. האם יש קצבה כזו?",
+                answers: [
+                    { text: "כן, יש קצבה מהסוגים האלה", next: 5 },
+                    { text: "לא בטוח, אשמח לבירור", result: "מומלץ לבדוק עם יועץ מקצועי את סוג הקצבה שלכם. נא צרו קשר לבירור." },
+                    { text: "לא, אין קצבה כזו", result: "פוליסת חיסכון מומלצת עבורכם מכיוון שאין עמידה בתנאי הקצבה המזערית." }
+                ]
+            },
+            {
+                id: 7,
+                text: "האם אתם נולדים ב-1948 או לפני כן?",
+                answers: [
+                    { text: "כן", result: "תיקון 190 מומלץ לקצבה עתידית, אך כדאי לשקול פוליסה למספר שנים ראשונות לניצול סעיף 125ד." },
+                    { text: "לא", next: 5 }
+                ]
+            },
+            {
+                id: 8,
+                text: "איזה רמת נזילות חשובה לכם?",
+                answers: [
+                    { text: "נזילות מלאה ללא מגבלות", result: "פוליסת חיסכון מומלצת בשל הנזילות המלאה ואי התלות בתלושי שכר." },
+                    { text: "נזילות בתנאים (גיל 60+ וקצבה)", next: 5 }
+                ]
+            },
+            {
+                id: 9,
+                text: "האם חשוב לכם המיסוי המופחת לירושה?",
+                answers: [
+                    { text: "כן, זה חשוב", next: 5 },
+                    { text: "לא בהכרח", result: "פוליסת חיסכון עשויה להתאים יותר בשל הגמישות הגבוהה יותר." }
+                ]
+            },
+            {
+                id: 10,
+                text: "האם אתם נולדים ב-1948 או לפני כן?",
+                answers: [
+                    { text: "כן", result: "פוליסת חיסכון מומלצת מאוד! תוכלו לנצל סעיף 125ד לחזר מס של עד 3,750 ₪ בשנה." },
+                    { text: "לא", result: "בסכום זה כדאי לשקול פוליסת חיסכון בשל עלויות התיקון 190 (38K נעולים) שיחסית גבוהות." }
+                ]
+            },
+            {
+                id: 11,
+                text: "האם הקצבה שלכם יציבה ורחוקה מהמינימום?",
+                answers: [
+                    { text: "כן, הקצבה יציבה וגבוהה", result: "תיקון 190 יכול להתאים, אך כדאי לשקול פיזור בין המוצרים לגיוון הסיכונים." },
+                    { text: "הקצבה קרובה למינימום", result: "פוליסת חיסכון מומלצת יותר כדי למנוע סיכון של 'התקעות' עם הכסף." }
+                ]
+            },
+            {
+                id: 12,
+                text: "בסכום גבוה כזה, האם שקלתם פיזור?",
+                answers: [
+                    { text: "כן, מעוניין בפיזור", result: "מומלץ פיזור בין תיקון 190 (לטווח ארוך וקצבה) ופוליסת חיסכון (לנזילות וגמישות). חשוב להתייעץ עם בעל רישיון." },
+                    { text: "מעדיף מוצר אחד", result: "בסכום גבוה כזה מומלץ מאוד התייעצות עם יועץ מקצועי לבחירה מותאמת אישית." }
+                ]
+            }
+        ];
+
+        let currentQuestion = 1;
+        let userAnswers = {};
+
+        function displayQuestion(questionId) {
+            const question = questions.find(q => q.id === questionId);
+            if (!question) return;
+
+            document.getElementById('question-text').textContent = question.text;
+            const answersContainer = document.getElementById('answers-container');
+            answersContainer.innerHTML = '';
+
+            question.answers.forEach((answer, index) => {
+                const button = document.createElement('button');
+                button.className = 'flowchart-button bg-blue-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-600 w-full max-w-md mx-auto block';
+                button.textContent = answer.text;
+                button.onclick = () => handleAnswer(questionId, index, answer);
+                answersContainer.appendChild(button);
+            });
+        }
+
+        function handleAnswer(questionId, answerIndex, answer) {
+            userAnswers[questionId] = answerIndex;
+
+            if (answer.result) {
+                showResult(answer.result);
+            } else if (answer.next) {
+                currentQuestion = answer.next;
+                displayQuestion(currentQuestion);
+            }
+        }
+
+        function showResult(recommendationText) {
+            document.getElementById('question-container').classList.add('hidden');
+            document.getElementById('result-container').classList.remove('hidden');
+            document.getElementById('recommendation-text').innerHTML = recommendationText;
+        }
+
+        function restartFlowchart() {
+            currentQuestion = 1;
+            userAnswers = {};
+            document.getElementById('question-container').classList.remove('hidden');
+            document.getElementById('result-container').classList.add('hidden');
+            displayQuestion(currentQuestion);
+        }
+
+        // Initialize flowchart
+        displayQuestion(1);
+    </script>
+</body>
+</html>
